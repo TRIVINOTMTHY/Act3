@@ -1,0 +1,17 @@
+<div class="container">
+  <h1>{{ title }}</h1>
+
+  <!-- Interpolation -->
+  <p>{{ message }}</p>
+
+  <!-- Property Binding -->
+  <img [src]="imageUrl" alt="Placeholder Image" />
+
+  <!-- Class Binding -->
+  <p [class.special]="isSpecial">This text is styled with class binding.</p>
+
+  <!-- Style Binding -->
+  <p [style.color]="color" [style.fontSize.px]="fontSize">
+    This text is styled with style binding.
+  </p>
+</div>
